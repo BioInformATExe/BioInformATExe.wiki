@@ -4,6 +4,7 @@ Starting in Bioinformatics can be daunting. Many people have spent many hours tr
 
 ## Recommended courses
 
+
 ### Linux
 
 The classic [UNIX Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/) (many years old now) is excellent for giving you a foundation for the command line, which is bascially the bioinformatican's pipette. 
