@@ -4,6 +4,7 @@ Starting in Bioinformatics can be daunting. Many people have spent many hours tr
 
 ## Recommended courses
 
+Here is a short list of courses we would recommend. 
 
 ### Linux
 
